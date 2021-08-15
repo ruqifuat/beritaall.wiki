@@ -1,8 +1,11 @@
 Welcome to the beritaall wiki!
 
 ===================================
+
 biasanya kan perlu pejet halaman 1 2 3 4 di tribun, detik, dll. Dengan ini ga perlu pejet. udah dibuka full lengkap beritanya
+
 ===================================
+
 sc: https://www.reddit.com/r/indonesia/comments/p4ns06/udah_jadi_berita_all_chrome_extension_silakan/
 
 Halo, seperti yang gw janjikan minggu lalu, ini udah jadi chrome extension agar auto berita all
